@@ -1,0 +1,155 @@
+{
+  "seed": 20260705,
+  "scales": {
+    "s120": 120,
+    "s1k": 1200,
+    "s10k": 12000
+  },
+  "strata": [
+    {"domain": "数学", "language": "zh"},
+    {"domain": "数学", "language": "en"},
+    {"domain": "编程", "language": "zh"},
+    {"domain": "编程", "language": "en"},
+    {"domain": "自然科学", "language": "zh"},
+    {"domain": "自然科学", "language": "en"},
+    {"domain": "人文历史", "language": "zh"},
+    {"domain": "人文历史", "language": "en"},
+    {"domain": "日常对话", "language": "zh"},
+    {"domain": "日常对话", "language": "en"},
+    {"domain": "文学创作", "language": "zh"},
+    {"domain": "文学创作", "language": "en"}
+  ],
+  "sources": [
+    {
+      "name": "gsm8k_en",
+      "dataset": "openai/gsm8k",
+      "config": "main",
+      "split": "train",
+      "adapter": "field",
+      "field": "question",
+      "domain": "数学",
+      "language": "en",
+      "license": "MIT"
+    },
+    {
+      "name": "mgsm_zh",
+      "dataset": "juletxara/mgsm",
+      "config": "zh",
+      "split": "test",
+      "adapter": "field",
+      "field": "question",
+      "domain": "数学",
+      "language": "zh",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "name": "mbpp_en",
+      "dataset": "google-research-datasets/mbpp",
+      "config": "sanitized",
+      "split": "train",
+      "adapter": "field",
+      "field": "prompt",
+      "fallback_fields": ["text"],
+      "domain": "编程",
+      "language": "en",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "mmlu_en",
+      "dataset": "cais/mmlu",
+      "config": "all",
+      "split": "test",
+      "adapter": "multiple_choice",
+      "question_field": "question",
+      "choices_field": "choices",
+      "rule_field": "subject",
+      "language": "en",
+      "license": "MIT",
+      "domain_rules": [
+        {
+          "domain": "自然科学",
+          "regex": "physics|chemistry|biology|astronomy|medicine|anatomy|virology|genetics|nutrition|electrical_engineering"
+        },
+        {
+          "domain": "人文历史",
+          "regex": "history|prehistory|world_religions|philosophy"
+        },
+        {
+          "domain": "数学",
+          "regex": "mathematics|statistics|abstract_algebra"
+        },
+        {
+          "domain": "编程",
+          "regex": "computer_science|machine_learning|computer_security"
+        }
+      ]
+    },
+    {
+      "name": "alpaca_en",
+      "dataset": "tatsu-lab/alpaca",
+      "split": "train",
+      "adapter": "instruction_input",
+      "instruction_field": "instruction",
+      "input_field": "input",
+      "rule_field": "instruction",
+      "language": "en",
+      "license": "CC-BY-NC-4.0",
+      "domain_rules": [
+        {
+          "domain": "编程",
+          "regex": "\\b(code|python|program|algorithm|function|debug|sql)\\b"
+        },
+        {
+          "domain": "自然科学",
+          "regex": "\\b(science|physics|chemistry|biology|astronomy|medical)\\b"
+        },
+        {
+          "domain": "人文历史",
+          "regex": "\\b(history|historical|ancient|dynasty|empire|culture)\\b"
+        },
+        {
+          "domain": "日常对话",
+          "regex": "\\b(advice|friend|conversation|comfort|recommend|daily|relationship)\\b"
+        },
+        {
+          "domain": "文学创作",
+          "regex": "\\b(write|story|poem|creative|rewrite|metaphor|novel|describe)\\b"
+        }
+      ]
+    },
+    {
+      "name": "alpaca_zh",
+      "dataset": "shibing624/alpaca-zh",
+      "split": "train",
+      "adapter": "instruction_input",
+      "instruction_field": "instruction",
+      "input_field": "input",
+      "rule_field": "instruction",
+      "language": "zh",
+      "license": "repository-defined",
+      "domain_rules": [
+        {
+          "domain": "编程",
+          "regex": "代码|编程|Python|程序|算法|函数|调试|数据库"
+        },
+        {
+          "domain": "自然科学",
+          "regex": "科学|物理|化学|生物|天文|医学|地理"
+        },
+        {
+          "domain": "人文历史",
+          "regex": "历史|古代|朝代|帝国|文化|哲学"
+        },
+        {
+          "domain": "日常对话",
+          "regex": "建议|朋友|对话|安慰|推荐|生活|关系|怎么办"
+        },
+        {
+          "domain": "文学创作",
+          "regex": "写|故事|诗|创作|改写|比喻|小说|描述"
+        }
+      ]
+    }
+  ]
+}
+

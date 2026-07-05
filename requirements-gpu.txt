@@ -1,0 +1,7 @@
+# Install PyTorch from the NVIDIA DGX Spark software stack or an ARM64 NGC
+# PyTorch container. Do not replace it with a generic x86-only wheel.
+accelerate>=1.10,<2
+safetensors>=0.5,<1
+sentencepiece>=0.2,<1
+transformers>=4.57,<6
+

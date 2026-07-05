@@ -1,0 +1,13 @@
+{"id":"math_zh_01","domain":"数学","language":"zh","text":"请计算：一个长方形长12厘米、宽7厘米，它的面积和周长分别是多少？请写出算式。"}
+{"id":"math_en_01","domain":"数学","language":"en","text":"Calculate the area and perimeter of a rectangle with length 12 cm and width 7 cm. Show the equations."}
+{"id":"code_zh_01","domain":"编程","language":"zh","text":"用 Python 写一个递归函数计算斐波那契数，并解释递归终止条件。"}
+{"id":"code_en_01","domain":"编程","language":"en","text":"Write a Python recursive function for Fibonacci numbers and explain the base case."}
+{"id":"science_zh_01","domain":"自然科学","language":"zh","text":"为什么海水会有潮汐？请说明月球引力、太阳引力和地球自转的作用。"}
+{"id":"science_en_01","domain":"自然科学","language":"en","text":"Why do ocean tides occur? Explain the roles of lunar gravity, solar gravity, and Earth's rotation."}
+{"id":"history_zh_01","domain":"人文历史","language":"zh","text":"简述丝绸之路如何促进古代中国、中亚和欧洲之间的贸易与文化交流。"}
+{"id":"history_en_01","domain":"人文历史","language":"en","text":"Explain how the Silk Road promoted trade and cultural exchange among ancient China, Central Asia, and Europe."}
+{"id":"chat_zh_01","domain":"日常对话","language":"zh","text":"朋友最近工作压力很大，我该怎样安慰他并给出不过分说教的建议？"}
+{"id":"chat_en_01","domain":"日常对话","language":"en","text":"My friend is stressed about work. How can I comfort them without sounding preachy?"}
+{"id":"writing_zh_01","domain":"文学创作","language":"zh","text":"写一段雨夜车站的短篇开头，营造安静、神秘而略带温暖的氛围。"}
+{"id":"writing_en_01","domain":"文学创作","language":"en","text":"Write the opening of a short story at a railway station on a rainy night, with a quiet, mysterious, slightly warm mood."}
+
